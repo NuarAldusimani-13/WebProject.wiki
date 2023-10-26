@@ -12,10 +12,10 @@ Include screenshots of the different sections of the website to provide an overv
   ![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/1d4cbba2-a877-4b22-9c62-09f3347d15b6)
 
 - Activities Page
-  ![Activities Page]![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/2699d102-c0d7-48f0-86dd-a7f09aac75ec)
+  ![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/2699d102-c0d7-48f0-86dd-a7f09aac75ec)
 
 - BMI Calculator
-  ![BMI Calculator](screenshots/3.png)
+  ![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/b4a26f24-cdde-46a6-b4ca-42eb5c971518)
 
 ## Technologies Used
 
