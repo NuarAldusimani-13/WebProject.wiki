@@ -9,7 +9,7 @@ The Sunshine Gym website is designed to provide users with a new way to embrace 
 Include screenshots of the different sections of the website to provide an overview of its design and layout.
 
 - Home Page
-  ![Home Page](screenshots/1.png)
+  ![Home Page]![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/1d4cbba2-a877-4b22-9c62-09f3347d15b6)
 
 - Activities Page
   ![Activities Page](screenshots/2.png)
