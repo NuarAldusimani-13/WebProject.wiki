@@ -30,7 +30,7 @@ Include screenshots of the different sections of the website to provide an overv
 
 The user experience on the website can be summarized using the following flowchart:
 
-![User Interaction Flowchart](screenshots/flowchart.png)
+![image](https://github.com/NuarAldusimani-13/WebProject/assets/114299172/8f89861f-2a0d-4699-96b0-cb79a5fd1c51)
 
 ## Getting Started
 
